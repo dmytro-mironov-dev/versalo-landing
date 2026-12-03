@@ -54,4 +54,4 @@ The workflow sets `SITE_URL` and `BASE_PATH` from the repository owner and name,
 - Headless Chrome at a 390 px mobile viewport: no horizontal scrolling, exact H1, every form state (empty, whitespace-only name, six invalid emails, one invalid field only, error clearing while typing, valid submit), exactly one `dataLayer` entry after repeated submits, no page reload, HTML typed into the name field not rendered, no console errors or CSP violations.
 - With JavaScript disabled: pressing Enter in the form does not submit it.
 - `npm audit`: 0 vulnerabilities.
-- Mobile performance: checked on [PageSpeed Insights](https://pagespeed.web.dev/) against the live URL (score recorded below after deploy).
+- [PageSpeed Insights, mobile](https://pagespeed.web.dev/analysis/https-dmytro-mironov-dev-github-io-versalo-landing/01edc6xegba0am7bjfzh38?form_factor=mobile) on the live URL, 3 Dec 2026: Performance 100, Accessibility 100, Best Practices 100, SEO 100.
