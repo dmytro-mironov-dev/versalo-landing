@@ -23,7 +23,7 @@ const faviconUrl = `${base}/favicon.svg`;
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href={faviconUrl} />
-    <meta name="theme-color" content="#1d3fd6" />
+    <meta name="theme-color" content="#0b0f2e" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Versalo" />
@@ -48,16 +48,25 @@ const faviconUrl = `${base}/favicon.svg`;
     box-sizing: border-box;
   }
 
+  [hidden] {
+    display: none !important;
+  }
+
   :root {
-    --brand: #1d3fd6;
-    --brand-dark: #142c99;
-    --ink: #14161f;
-    --muted: #4a5068;
-    --line: #dde1ee;
-    --bg-soft: #f4f6fc;
+    --brand: #4f46e5;
+    --brand-dark: #4338ca;
+    --brand-soft: #eef2ff;
+    --accent: #06b6d4;
+    --night: #0b0f2e;
+    --ink: #0f1222;
+    --muted: #525a75;
+    --line: #e3e6f0;
+    --bg-soft: #f6f7fb;
     --error: #b3261e;
-    --success: #146c2e;
-    --radius: 14px;
+    --success: #12703a;
+    --radius: 18px;
+    --shadow-sm: 0 1px 2px rgba(15, 18, 34, 0.06), 0 2px 8px rgba(15, 18, 34, 0.04);
+    --shadow-lg: 0 24px 60px -20px rgba(15, 18, 34, 0.25), 0 8px 20px -8px rgba(15, 18, 34, 0.12);
     color-scheme: light;
   }
 
@@ -70,16 +79,24 @@ const faviconUrl = `${base}/favicon.svg`;
     html {
       scroll-behavior: auto;
     }
+
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
   }
 
   body {
     margin: 0;
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
     color: var(--ink);
     background: #fff;
     overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
   }
 
   img,
@@ -91,7 +108,7 @@ const faviconUrl = `${base}/favicon.svg`;
   h1,
   h2,
   h3 {
-    line-height: 1.2;
+    line-height: 1.15;
     margin: 0 0 0.75rem;
   }
 
@@ -104,7 +121,7 @@ const faviconUrl = `${base}/favicon.svg`;
   }
 
   :focus-visible {
-    outline: 3px solid var(--brand);
-    outline-offset: 2px;
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
   }
 </style>
